@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Filament\Books\BusinessPlusDiaryResource\Pages;
+
+use App\Filament\Books\BusinessPlusDiaryResource;
+use Filament\Resources\Pages\EditRecord as BasePage;
+
+class EditRecord extends BasePage
+{
+    protected static string $resource = BusinessPlusDiaryResource::class;
+}
